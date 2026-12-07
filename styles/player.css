@@ -38,11 +38,7 @@ body[data-player-style="dock"] .player {
 }
 
 body.player-tint .player {
-    --player-surface: color-mix(
-        in srgb,
-        var(--primary) 5%,
-        var(--bg-soft)
-    );
+    --player-surface: color-mix(in srgb, var(--primary) 5%, var(--bg-soft));
 }
 
 .player-card {
@@ -121,17 +117,6 @@ body.player-tint .player {
     border: 1px solid var(--vinyl-hole);
     border-radius: 50%;
     background: var(--player-surface);
-}
-
-body.is-playing .vinyl,
-body.is-playing .fs-vinyl {
-    animation: player-spin 4s linear infinite;
-}
-
-@keyframes player-spin {
-    to {
-        transform: rotate(360deg);
-    }
 }
 
 .player-meta {

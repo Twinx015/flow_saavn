@@ -192,6 +192,7 @@ body.player-tint .fullscreen-view {
 .fs-controls {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 8px;
     margin-top: 20px;
 }
@@ -242,11 +243,12 @@ body.player-tint .fullscreen-view {
 .fs-queue {
     display: grid;
     grid-template-rows: auto minmax(0, 1fr);
-    max-height: min(520px, 68vh);
+    max-height: min(560px, 68vh);
     overflow: hidden;
     background: var(--player-surface);
-    border: 1px solid var(--player-line);
+    /*border: 1px solid var(--player-line);*/
     border-radius: var(--player-radius);
+    overflow-x: hidden;
 }
 
 .fs-queue .queue-list {
